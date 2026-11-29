@@ -1,0 +1,10 @@
+{"title": "A Wave of Molasses Killed 21 People in Boston",
+ "scenes": [
+  {"dur": 5, "kicker": "BOSTON · JANUARY 15, 1919", "head": ["A WAVE OF", "MOLASSES"], "art": "wave", "caption": ["It killed 21 people.", "This really happened."]},
+  {"dur": 7, "kicker": "THE NORTH END", "head": ["A 50-FOOT", "STEEL TANK"], "art": "tank", "caption": ["Over 2 million gallons", "of sticky, sweet molasses."]},
+  {"dur": 6, "kicker": "AROUND LUNCHTIME", "head": ["THEN IT", "BURST"], "art": "crack", "caption": ["Witnesses heard a deep rumble", "and popping rivets."]},
+  {"dur": 7, "kicker": "ABOUT 35 MPH", "head": ["A BROWN", "TIDAL WAVE"], "art": "wave", "caption": ["It crushed buildings", "and swept people off the street."]},
+  {"dur": 6, "kicker": "THE ELEVATED RAILWAY", "head": ["IT HIT", "A TRAIN"], "art": "train", "caption": ["The wave knocked an elevated", "train off its tracks."]},
+  {"dur": 6, "kicker": "THE TOLL", "head": ["21 DEAD"], "art": "crowd", "counter": {"to": 150, "label": "INJURED"}, "caption": ["Clean-up took weeks."]},
+  {"dur": 7, "kicker": "1925 · THE VERDICT", "head": ["THE TANK", "WAS UNSOUND"], "art": "court", "caption": ["Its owners were found liable.", "Could you have outrun it?"]}
+ ]}
