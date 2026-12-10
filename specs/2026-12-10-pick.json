@@ -1,0 +1,7 @@
+{"type":"pickacard",
+ "hook":["Close your eyes.","Then choose your card."],
+ "piles":[
+  {"numeral":"III","name":"THE EMPRESS","symbol":"crown","messages":[["Let yourself bloom"],["Good things grow","when you rest."]]},
+  {"numeral":"IX","name":"THE HERMIT","symbol":"star","messages":[["Your quiet is sacred"],["The answers come","in the stillness."]]},
+  {"numeral":"I","name":"ACE OF CUPS","symbol":"cup","messages":[["A new joy is near"],["Open your heart","and let it in."]]}],
+ "cta":["Which one did you pick?","Comment 1, 2 or 3"]}
