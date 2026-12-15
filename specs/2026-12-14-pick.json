@@ -1,0 +1,7 @@
+{"type":"pickacard",
+ "hook":["Thinking about love?","Pick a card for your heart."],
+ "piles":[
+  {"numeral":"II","name":"TWO OF CUPS","symbol":"cup","messages":[["A heart that meets yours"],["Let real connection","find its way to you."]]},
+  {"numeral":"VI","name":"THE LOVERS","symbol":"heart","messages":[["Choose love, choose you"],["The right love feels","like coming home."]]},
+  {"numeral":"XIX","name":"THE SUN","symbol":"sun","messages":[["Let your light be seen"],["Love grows best","where you shine."]]}],
+ "cta":["Which one did you pick?","Comment 1, 2 or 3"]}
