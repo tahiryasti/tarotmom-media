@@ -1,0 +1,7 @@
+{"type":"pickacard",
+ "hook":["Wondering about your work?","Pick a card for your path."],
+ "piles":[
+  {"numeral":"VIII","name":"EIGHT OF PENTACLES","symbol":"star","messages":[["Your effort is building"],["Small steps today","shape your future."]]},
+  {"numeral":"I","name":"THE MAGICIAN","symbol":"infinity","messages":[["You have what it takes"],["Your gifts are ready","to be used."]]},
+  {"numeral":"III","name":"THREE OF WANDS","symbol":"wheel","messages":[["New doors are opening"],["Look ahead, your","next step is near."]]}],
+ "cta":["Which one did you pick?","Comment 1, 2 or 3"]}
